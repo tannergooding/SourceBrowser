@@ -14,7 +14,7 @@ Of course Source Browser allows you to browse its own source code:
 Now also available on NuGet:
 [https://www.nuget.org/packages/TannerGooding.SourceBrowser](https://www.nuget.org/packages/TannerGooding.SourceBrowser)
 
-## Instructions to Build (requires Visual Studio 2026 and the .NET 10 SDK):
+## Instructions to Build (requires Visual Studio 2026 and the .NET 11 SDK):
  1. git clone https://github.com/tannergooding/SourceBrowser
  2. cd SourceBrowser
  3. Build.cmd
@@ -39,7 +39,7 @@ Now also available on NuGet:
  6. Pass /root:<path> if you want to preserve relative .sln folders rather than merging all solutions. This folder must contain all specified .sln or .csproj paths.
  7. Set SourceIndexServer project as startup and run/debug the website.
 
-**Note:** Visual Studio 2026 (with the .NET 10 SDK) is required to build Source Browser.
+**Note:** Visual Studio 2026 (with the .NET 11 SDK) is required to build Source Browser.
 
 ## Conceptual design
 

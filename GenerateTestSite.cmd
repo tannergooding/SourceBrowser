@@ -13,5 +13,5 @@ rem bin\...\Web folder (WebsiteFinalizer.Finalize copies that "Web" template int
 rem every pass, so nesting /out inside it would re-copy the site into itself each run).
 rem RunTestSite.cmd points SourceIndexServer's --contentRoot at this same TestSite folder.
 if exist src\SourceIndexServer\TestSite rd /s /q src\SourceIndexServer\TestSite
-src\HtmlGenerator\bin\Debug\net10.0\HtmlGenerator.exe TestCode\TestSolution.sln TestCode\RepoB\RepoB.slnx /out:src\SourceIndexServer\TestSite /force /config:windows /configAxes:os=windows /p:DefineConstants=WINDOWS /repoPath:"TestCode\RepoB"="RepoB" /repoPath:"TestCode"="RepoA"
-src\HtmlGenerator\bin\Debug\net10.0\HtmlGenerator.exe TestCode\TestSolution.sln TestCode\RepoB\RepoB.slnx /out:src\SourceIndexServer\TestSite /incremental /config:linux /configAxes:os=linux /repoPath:"TestCode\RepoB"="RepoB" /repoPath:"TestCode"="RepoA"
+src\HtmlGenerator\bin\Debug\net11.0\HtmlGenerator.exe TestCode\TestSolution.sln TestCode\RepoB\RepoB.slnx /out:src\SourceIndexServer\TestSite /force /config:windows /configAxes:os=windows /p:DefineConstants=WINDOWS /repoPath:"TestCode\RepoB"="RepoB" /repoPath:"TestCode"="RepoA"
+src\HtmlGenerator\bin\Debug\net11.0\HtmlGenerator.exe TestCode\TestSolution.sln TestCode\RepoB\RepoB.slnx /out:src\SourceIndexServer\TestSite /incremental /config:linux /configAxes:os=linux /repoPath:"TestCode\RepoB"="RepoB" /repoPath:"TestCode"="RepoA"
